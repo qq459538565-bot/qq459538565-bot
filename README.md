@@ -12,8 +12,10 @@ Two stubborn beliefs sit behind everything I ship:
 
 | Project | What it does | Link |
 | :--- | :--- | :--- |
-| **AdPack HTML5** | Free 0-upload HTML5 Ad ZIP Validator (Google Ads 600 KB, IAB 150 KB, DV360, Adform, App Campaigns), free `clickTag` snippet generator & Figma pure-CSS banner plugin | [ZIP Validator](https://adpack.localledgerstudio.xyz/?utm_source=github) · [clickTag Generator](https://adpack.localledgerstudio.xyz/clicktag-generator?utm_source=github) · [Free Figma Kit](https://www.figma.com/community/file/1707694370398236181) |
-| **MailPack HTML** | Free 0-upload Gmail 102 KB + Dual-Outlook VML Preflight Checker, free bulletproof Outlook VML button generator & Figma-to-ESP (Klaviyo/Mailchimp/Braze/HubSpot) plugin | [Email Preflight](https://mailpack.localledgerstudio.xyz/?utm_source=github) · [Outlook VML Generator](https://mailpack.localledgerstudio.xyz/outlook-vml-button-generator?utm_source=github) · [Free Figma Kit](https://www.figma.com/community/file/1707694387497252374) |
+| **AdPack HTML5** | Free 0-upload HTML5 Ad ZIP Validator (Google Ads 600 KB, IAB 150 KB, DV360, Adform, App Campaigns), free `clickTag` snippet generator & Figma pure-CSS banner plugin | [ZIP Validator](https://adpack.localledgerstudio.xyz/?utm_source=github) · [clickTag Generator](https://adpack.localledgerstudio.xyz/clicktag-generator?utm_source=github) · [60s Fix Video](https://www.youtube.com/watch?v=0h3jyBYSXgU) · [Free Figma Kit](https://www.figma.com/community/file/1707694370398236181) |
+| **MailPack HTML** | Free 0-upload Gmail 102 KB + Dual-Outlook VML Preflight Checker, free bulletproof Outlook VML button generator & Figma-to-ESP (Klaviyo/Mailchimp/Braze/HubSpot) plugin | [Email Preflight](https://mailpack.localledgerstudio.xyz/?utm_source=github) · [Outlook VML Generator](https://mailpack.localledgerstudio.xyz/outlook-vml-button-generator?utm_source=github) · [VML Video](https://www.youtube.com/watch?v=4SNUDoHD3Ys) · [102KB Video](https://www.youtube.com/watch?v=czDaUdKVnFw) · [Free Figma Kit](https://www.figma.com/community/file/1707694387497252374) |
+| **SpecPack Handoff** *(Demo)* | Offline archival HTML redline inspector + `DESIGN.md` / W3C `tokens.json` / Tailwind v4 `@theme` ZIP spec for air-gapped teams & Cursor/Claude Code | [Live 5-Screen Demo + ZIP](https://qq459538565-bot.github.io/riskops-mcp-suite/specpack/) |
+| **BoothMapPack** *(Demo)* | Flat `$49/event` interactive mobile SVG floor plan compiler for 100-500 booth regional expos (10-sec CSV status updates, zero monthly SaaS) | [Live 144-Booth Mobile Demo](https://qq459538565-bot.github.io/riskops-mcp-suite/boothmap/) |
 | **LocalLedger Studio** | Browser-local single-file workbenches: EInvoiceLocal (XRechnung / ZUGFeRD), CRAGuard (EU CRA SBOM), PropGuard, TradeGuard & YC DNS datasets | [www.localledgerstudio.xyz](https://www.localledgerstudio.xyz/?utm_source=github) |
 | **RiskOps MCP Suite** | Zero-dependency Node.js stdio MCP server + free web portal (`audit_vendor_security`, SEC 8-K filings, Google OSV.dev CVEs, IEEE-754 quant math) | [Repo](https://github.com/qq459538565-bot/riskops-mcp-suite) · [Portal](https://qq459538565-bot.github.io/riskops-mcp-suite/) |
 | **LocalLedger Bank PDF -> CSV** | Converts digital US/UK/EU (`1.234,56 €`, `DD.MM.YYYY`) & Amex bank PDFs to QuickBooks/Xero CSV inside your browser tab — works with Wi-Fi off | [Try Live Demo](https://qq459538565-bot.github.io/riskops-mcp-suite/bank-converter/index.html) |
@@ -39,9 +41,16 @@ Two stubborn beliefs sit behind everything I ship:
 
 ---
 
+### Fixed-Scope Async Engineering Sprints (Zero Retainer Lock-In)
+
+Need fast, verifiable technical execution inside your own GitHub / staging account?
+- **Supabase RLS & Vibe-Code Pre-Launch Security Audit (`$149–$399` fixed)**: 15-point audit + multi-tenant RLS/Storage/Stripe webhook hardening PR for Lovable, Bolt, Cursor, and Next.js apps.
+- **Zapier / Make -> n8n Workflow Migration (`$199–$499` fixed)**: Hardened n8n workflows with Error Trigger alerts, deduplication, and retry/backoff (send 1 Zap screenshot for a free 12h `.json` proof).
+- **Agency Figma-to-Outlook Hybrid HTML & CM360 HTML5 Overflow (`$99–$299` fixed)**: Dual-Outlook VML, `<102KB` Gmail-safe email builds & `<150KB` clickTag-verified banner sets.
+
 ### Reach Me Directly
 
-Found a bug in a validator, spotted a stale DNS record, or want to compare notes on local-first Figma/browser tools and MCP servers?
+Found a bug in a validator, need a fixed-scope sprint, or want to test our Figma/browser tools?
 
 - Email: [support@localledgerstudio.xyz](mailto:support@localledgerstudio.xyz)
-- Web: [localledgerstudio.xyz](https://www.localledgerstudio.xyz/) · [riskops-mcp-suite](https://qq459538565-bot.github.io/riskops-mcp-suite/)
+- YouTube: [@RiskOpsRadar](https://www.youtube.com/@RiskOpsRadar) · Web: [localledgerstudio.xyz](https://www.localledgerstudio.xyz/) · [riskops-mcp-suite](https://qq459538565-bot.github.io/riskops-mcp-suite/)
