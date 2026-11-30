@@ -1,6 +1,6 @@
-### Hi, I'm Tao Zhu
+### LocalLedger Studio & RiskOps Lab
 
-I'm the independent developer behind **LocalLedger Studio** and **RiskOps Lab**. Ignore the auto-generated `-bot` suffix on this GitHub handle — real human here, writing plain JavaScript and Node.js without a VC deck or a sales team.
+Independent engineering studio building browser-local financial tools, Figma-to-HTML/HTML5 compilers, and public-data security utilities without a VC deck or a sales team.
 
 Two stubborn beliefs sit behind everything I ship:
 
